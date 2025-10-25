@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Monetix</title>
+    <link rel="icon" href="assets/favicon-new.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <h2>Connexion joueur</h2>
+        <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+        <input type="password" id="password" placeholder="Mot de passe" required>
+        <button onclick="fetchLogin(false);">Se connecter</button>
+
+        <h2>Connexion admin</h2>
+        <input type="text" id="adminUsername" placeholder="Nom d'utilisateur Admin" required>
+        <input type="password" id="adminPassword" placeholder="Mot de passe Admin" required>
+        <button onclick="fetchLogin(true);">Se connecter en admin</button>
+
+        <div class="link-container">
+            <a href="register.html">Pas encore inscrit ? Inscrivez-vous ici !</a>
+        </div>
+    </div>
+
+    <script src="assets/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Administration - Monetix</title>
+    <link rel="icon" href="assets/favicon-new.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>Administration</title>
+</head>
+<body class="admin-page">
+    <h1>Administration</h1>
+    <div id="registerForm">
+        <label>Nom du produit : <input type="text" id="productName"></label><br>
+        <label>Prix de base : <input type="number" id="productBasePrice"></label><br>
+        <label>Prix d’achat usine : <input type="number" id="productFactoryPrice"></label><br>
+        <label>Prix de vente usine : <input type="number" id="productFactorySellPrice"></label><br>
+        <label>Prix d’achat entrepôt : <input type="number" id="productStoragePrice"></label><br>
+        <label>Prix de vente entrepôt : <input type="number" id="productStorageSellPrice"></label><br>
+        <label>Prix unitaire : <input type="number" id="unitPrice"></label><br>
+        <label>Coefficient tick : <input type="number" id="coeff_tick"></label><br>
+        <label>Coefficient demande : <input type="number" id="coeff_demand"></label><br>
+        <label>Tick minimum: <input type="number" id="tick_min"></label><br>
+        <label>Tick de base: <input type="number" id="tick_base"></label><br>
+        <button onclick="addProduct()">Ajouter Produit</button>
+    </div>
+    <h1>Produits existants</h1>
+    <table id="productTable">
+    <thead>
+        <tr>
+        <th>Nom</th>
+        <th>Prix de base</th>
+        <th>Usine (A/V)</th>
+        <th>Entrepôt (A/V)</th>
+        <th>Unit €</th>
+        <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="productTableBody">
+    </tbody>
+    </table>
+    <h1>Utilisateurs</h1>
+    <table id="userTable">
+    <thead>
+        <tr>
+        <th>Nom</th>
+        <th>Âge</th>
+        <th>Rôle</th>
+        <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="userTableBody">
+    </tbody>
+    </table>
+    <button onclick="logout()">Se déconnecter</button>
+    <script src="assets/admin.js"></script>
+</body>
+</html>
+
+
+
+

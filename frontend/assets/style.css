@@ -1,0 +1,448 @@
+
+/* ========== STRUCTURE COMMUNE POUR TOUTES LES PAGES ========== */
+.login-page, .register-page, .admin-page, .game-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ========== LOGIN PAGE ========== */
+.login-page {
+    background-image: url('pictures/background3.png');
+    height: 100vh;
+    justify-content: center;
+    padding: 0;
+}
+
+.login-page .login-container {
+    width: 350px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.login-page .login-container h2 {
+    margin-bottom: 15px;
+    color: #24476f;
+}
+
+.login-page .login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.login-page .login-container button {
+    width: 94%;
+    padding: 10px;
+    background-color: #2f76bb;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-page .login-container button:hover {
+    background-color: #1e5a8f;
+}
+
+.login-page .link-container {
+    margin-top: 15px;
+}
+
+.login-page .link-container a {
+    color: #2f76bb;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.login-page .link-container a:hover {
+    color: #1e5a8f;
+}
+
+/* ========== REGISTER PAGE ========== */
+.register-page {
+    background-image: url('pictures/background.png');
+    height: 100vh;
+    justify-content: center;
+    padding: 0;
+}
+
+.register-page .register-container {
+    width: 360px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    backdrop-filter: blur(5px);
+    text-align: center;
+}
+
+.register-page .register-container h2 {
+    color: #24476f;
+    margin-bottom: 15px;
+}
+
+.register-page .register-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px auto;
+    display: block;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.register-page .register-container button {
+    width: 94%;
+    padding: 10px;
+    background-color: #2f76bb;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.register-page .register-container button:hover {
+    background-color: #1e5a8f;
+}
+
+.register-page .link-container {
+    margin-top: 15px;
+}
+
+.register-page .link-container a {
+    color: #2f76bb;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.register-page .link-container a:hover {
+    color: #1e5a8f;
+}
+
+/* ========== ADMIN PAGE ========== */
+.admin-page {
+    background-image: url('pictures/background3.png');
+    padding-top: 50px;
+}
+
+.admin-page h1 {
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+    margin-bottom: 25px;
+}
+
+.admin-page #registerForm {
+    width: 400px;
+    padding: 20px 30px;
+    background-color: rgba(47, 118, 187, 0.9);
+    color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    backdrop-filter: blur(4px);
+}
+
+.admin-page #registerForm label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.admin-page #registerForm input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.admin-page #registerForm button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #2f76bb;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.admin-page #registerForm button:hover {
+    background-color: #e6e6e6;
+    color: #1e5a8f;
+}
+
+.admin-page #userTable {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+}
+
+.admin-page #userTable th,
+.admin-page #userTable td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    font-size: 15px;
+    color: #24476f;
+}
+
+.admin-page #userTable th {
+    background-color: #2f76bb;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.admin-page #userTable tr:hover {
+    background-color: rgba(47, 118, 187, 0.1);
+}
+
+.admin-page #userTable td button {
+    background-color: #2f76bb;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.admin-page #userTable td button:hover {
+    background-color: #1e5a8f;
+}
+
+.admin-page #productTable {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+}
+
+
+.admin-page  #productTable th,
+.admin-page  #productTable td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    font-size: 15px;
+    color: #24476f;
+}
+
+.admin-page  #productTable th {
+    background-color: #2f76bb;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.admin-page  #productTable tr:hover {
+    background-color: rgba(47, 118, 187, 0.1);
+}
+
+.admin-page  #productTable td button {
+    background-color: #2f76bb;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.admin-page  #productTable td button:hover {
+    background-color: #1e5a8f;
+}
+
+  
+
+/* ========== GAME PAGE ========== */
+.game-page {
+    background-image: url('pictures/background3.png');
+    padding-top: 20px;
+}
+
+.game-page h1 {
+    color: #24476f;
+    background-color: rgba(255,255,255,0.8);
+    padding: 10px 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+.game-page #argent {
+    color: #ffffff;
+    background-color: #2f76bb;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    margin-bottom: 10px;
+}
+
+.game-page .game-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    width: 2000px;
+}
+
+.game-page .titles-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    justify-content: center;
+    background: rgba(47, 118, 187, 0.9);
+    color: #ffffff;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+.game-page .column-title {
+    font-weight: bold;
+    text-align: center;
+    flex: 1;
+}
+
+.game-page .products-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 900px;
+    overflow-y: auto;
+    border-radius: 8px;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.game-page .product {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: rgba(255,255,255,0.9);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+.game-page .product-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.game-page button {
+    margin-top: 5px;
+    padding: 10px 20px;
+    background-color: #2f76bb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.game-page button:hover {
+    background-color: #1e5a8f;
+}
+
+.game-page button:active {
+    background-color: #154168;
+}
+
+.game-page canvas {
+    margin-top: 15px;
+    max-width: 100%;
+    height: auto;
+}
+
+.game-page div {
+    color: #24476f;
+}
+
+.game-page .leaderboard-container {
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    max-width: 300px;
+    background-color: #f9f9f9;
+}
+
+.game-page .leaderboard-container h2 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.game-page #leaderboard {
+    list-style: none;
+    padding-left: 0;
+}
+
+.game-page #leaderboard li {
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+
+.game-page .product-icon {
+    width: 120px;
+    height: 120px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.game-page .icon-small {
+    width: 120px;
+    height: 120px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.game-page .disabled-button {
+    opacity: 0.5;
+    pointer-events: none;
+    background-color: #999 !important;
+    cursor: not-allowed;
+  }

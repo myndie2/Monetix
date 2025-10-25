@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="assets/favicon-new.ico" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Stratégie Économique</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+    <script defer src="assets/game.js"></script>
+</head>
+<body class="game-page">
+    <h1>Monetix</h1>
+    <div id="argent">Argent : <span id="money">35000</span> €</div>
+    
+    <div class="game-container">
+        <div class="titles-container">
+            <div class="column-title">Produit</div>
+            <div class="column-title">Usine</div>
+            <div class="column-title">Stockage</div>
+            <div class="column-title">Bénéfices</div>
+            <div class="column-title">Demande</div>
+        </div>
+        
+        <div class="products-container"></div>
+
+        <template id="product-template">
+            <div class="product" id="product-__ID__">
+                <div class="product-content">
+                    <img src="assets/pictures/__ID__.png" alt="__NAME__" class="product-icon">
+                    <button id="__ID__" onclick="unlockProduct(event)">__NAME__ (__BASE__€)</button>
+                </div>
+                <div class="product-content">
+                    <img src="assets/pictures/usine.png" alt="Usine" class="icon-small">
+                    <button onclick="buyFactory(event)">Acheter une usine (__FPRICE__€)</button>
+                    <button onclick="sellFactory(event)">Vendre une usine (__FSELL__€)</button>
+                    <p>Usines possédées : <span class="factories">0</span></p>
+                </div>
+                <div class="product-content">
+                    <img src="assets/pictures/entrepot.png" alt="Usine" class="icon-small">
+                    <button onclick="buyStorage(event)">Acheter un entrepot (__SPRICE__€)</button>
+                    <button onclick="sellStorage(event)">Vendre un entrepot (__SSELL__€)</button>
+                    <p>Entrepots possédés : <span class="storage">0</span></p>
+                </div>
+                <div class="product-content">
+                    <img src="assets/pictures/benefice.png" alt="Usine" class="icon-small">
+                    <p>Bénéfice : <span class="profit">0</span></p>
+                </div>
+                <div class="product-content">
+                    <p>Demande : <span class="demande">0</span></p>
+                </div>
+            </div>
+        </template>
+    </div>
+
+    <div class="leaderboard-container">
+        <h2>🏆 Classement des Joueurs</h2>
+        <ul id="leaderboard"></ul>
+    </div>
+
+    <button onclick="logout()">Se déconnecter</button>
+</body>
+</html>
+
+
+
+
+
+
